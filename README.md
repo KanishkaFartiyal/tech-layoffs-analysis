@@ -15,6 +15,11 @@ Management Studio and Python, with visualizations built in Seaborn.
 - **Full Remote** roles pay significantly more than on-site positions
 - Highest paying data science role: **Research Team Lead** at avg $157K+
 - Average data science salary: **$157,527**
+- High funding does NOT guarantee job security
+- Layoffs spiked post-ChatGPT launch (2023)
+- US data science salaries far exceed India salaries
+- Some industries recovered while others kept cutting
+- Total of 12 SQL queries with advanced visualizations
 
 ## Business Questions Answered
 | # | Question |
